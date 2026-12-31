@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Weekly Meal Planner",
+  "short_name": "Weekly",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f6f0",
+  "theme_color": "#f7f6f0",
+  "icons": [
+    {
+      "src": "./app-icon.png?v=a5393f955772",
+      "sizes": "1018x1018",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

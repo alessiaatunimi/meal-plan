@@ -1,0 +1,9 @@
+{
+  "name": "meal-plan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check public/app.js && node --check public/planner.js && node --check public/sync.js",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
